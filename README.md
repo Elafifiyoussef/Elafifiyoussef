@@ -6,7 +6,7 @@ I believe that blending creativity and technical expertise leads to solutions th
 My goal is to build a bridge between these areas, bringing them together in exciting and transformative ways.
 
 ### 🌱 Currently Learning:  
-Working on **Laravel** project.
+Working on **Express.js + React.js** project.
 
 ### 🔗 Projects:  
 
