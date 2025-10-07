@@ -32,3 +32,17 @@ Latest project: [MedNova](https://github.com/Elafifiyoussef/medicalOffice) — M
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GTK](https://img.shields.io/badge/GTK-2C2255?style=flat-square&logo=GTK&logoColor=white)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=Qt&logoColor=white)
+
+## 📊 **GitHub Activity**
+
+<div align="center">
+  
+  <img src="https://github-readme-stats.vercel.app/api?username=Elafifiyoussef&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=58A6FF&text_color=C9D1D9&title_color=58A6FF" width="49%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Elafifiyoussef&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF6B35&currStreakLabel=58A6FF" width="49%" />
+  
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Elafifiyoussef&custom_title=Contribution%20Graph&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FF6B35&area=true&hide_border=true" width="100%" />
+</div>
+
