@@ -119,6 +119,7 @@ def render(stats, theme):
         x = left + i * slot + 4
         h = max(height * n / ceiling, 3)
         rect(x, base - h, slot - 8, h, (c["peak"] if n == top else c["bar"]) if n else c["empty"], r=2)
+        text(x + (slot - 8) / 2, base - h - 5, n, 10, anchor="middle")
         if (len(recent) - 1 - i) % 5 == 0:
             text(x + (slot - 8) / 2, 347, short(date), 11, anchor="middle")
     out.append("</svg>")
