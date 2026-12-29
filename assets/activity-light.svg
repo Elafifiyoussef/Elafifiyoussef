@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="360" viewBox="0 0 846 360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>GitHub contribution activity</title>
+<rect x="0.5" y="0.5" width="275.0" height="92.0" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="16.5" y="27.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Total contributions</text>
+<text x="16.5" y="57.0" font-size="24" fill="#1f2328" font-weight="600" text-anchor="start">1,134</text>
+<text x="16.5" y="79.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Since Mar 17, 2023</text>
+<rect x="285.5" y="0.5" width="275.0" height="92.0" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="301.5" y="27.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Current streak</text>
+<text x="301.5" y="57.0" font-size="24" fill="#1f2328" font-weight="600" text-anchor="start">10 days</text>
+<text x="301.5" y="79.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Dec 19 – Dec 28</text>
+<rect x="570.5" y="0.5" width="275.0" height="92.0" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="586.5" y="27.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Longest streak</text>
+<text x="586.5" y="57.0" font-size="24" fill="#1f2328" font-weight="600" text-anchor="start">22 days</text>
+<text x="586.5" y="79.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">Nov 26 – Dec 17</text>
+<rect x="0.5" y="104.5" width="845.0" height="255.0" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="16.0" y="130.0" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">Last 31 days</text>
+<text x="830.0" y="130.0" font-size="12" fill="#59636e" font-weight="400" text-anchor="end">400 contributions · 30 active days · best day 47</text>
+<line x1="48" x2="830" y1="328.0" y2="328.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="38.0" y="332.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="end">0</text>
+<line x1="48" x2="830" y1="242.0" y2="242.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="38.0" y="246.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="end">25</text>
+<line x1="48" x2="830" y1="156.0" y2="156.0" stroke="#d1d9e0" stroke-width="1"/>
+<text x="38.0" y="160.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="end">50</text>
+<rect x="52.0" y="314.2" width="17.2" height="13.8" rx="2" fill="#2da44e" stroke="none"/>
+<text x="60.6" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Nov 28</text>
+<rect x="77.2" y="310.8" width="17.2" height="17.2" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="102.5" y="321.1" width="17.2" height="6.9" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="127.7" y="307.4" width="17.2" height="20.6" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="152.9" y="307.4" width="17.2" height="20.6" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="178.1" y="307.4" width="17.2" height="20.6" rx="2" fill="#2da44e" stroke="none"/>
+<text x="186.7" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 3</text>
+<rect x="203.4" y="293.6" width="17.2" height="34.4" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="228.6" y="310.8" width="17.2" height="17.2" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="253.8" y="324.6" width="17.2" height="3.4" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="279.0" y="286.7" width="17.2" height="41.3" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="304.3" y="324.6" width="17.2" height="3.4" rx="2" fill="#2da44e" stroke="none"/>
+<text x="312.9" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 8</text>
+<rect x="329.5" y="321.1" width="17.2" height="6.9" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="354.7" y="300.5" width="17.2" height="27.5" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="379.9" y="324.6" width="17.2" height="3.4" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="405.2" y="321.1" width="17.2" height="6.9" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="430.4" y="166.3" width="17.2" height="161.7" rx="2" fill="#116329" stroke="none"/>
+<text x="439.0" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 13</text>
+<rect x="455.6" y="276.4" width="17.2" height="51.6" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="480.8" y="183.5" width="17.2" height="144.5" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="506.1" y="214.5" width="17.2" height="113.5" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="531.3" y="293.6" width="17.2" height="34.4" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="556.5" y="325.0" width="17.2" height="3.0" rx="2" fill="#eff2f5" stroke="none"/>
+<text x="565.1" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 18</text>
+<rect x="581.7" y="290.2" width="17.2" height="37.8" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="607.0" y="303.9" width="17.2" height="24.1" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="632.2" y="269.5" width="17.2" height="58.5" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="657.4" y="321.1" width="17.2" height="6.9" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="682.6" y="252.3" width="17.2" height="75.7" rx="2" fill="#2da44e" stroke="none"/>
+<text x="691.3" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 23</text>
+<rect x="707.9" y="235.1" width="17.2" height="92.9" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="733.1" y="197.3" width="17.2" height="130.7" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="758.3" y="221.4" width="17.2" height="106.6" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="783.5" y="238.6" width="17.2" height="89.4" rx="2" fill="#2da44e" stroke="none"/>
+<rect x="808.8" y="324.6" width="17.2" height="3.4" rx="2" fill="#2da44e" stroke="none"/>
+<text x="817.4" y="347.0" font-size="11" fill="#59636e" font-weight="400" text-anchor="middle">Dec 28</text>
+</svg>
